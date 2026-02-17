@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "first_name": "Ugo",
+    "last_name": "Naden",
+    "email": "unaden0@ted.com",
+    "gender": "Male",
+    "job_title": "VP Product Management"
+  },
+  {
+    "id": 2,
+    "first_name": "Feliks",
+    "last_name": "Josephsen",
+    "email": "fjosephsen1@ox.ac.uk",
+    "gender": "Male",
+    "job_title": "Programmer III"
+  },
+  {
+    "id": 3,
+    "first_name": "Ignatius",
+    "last_name": "Diack",
+    "email": "idiack2@wunderground.com",
+    "gender": "Male",
+    "job_title": "Quality Control Specialist"
+  },
+  {
+    "id": 4,
+    "first_name": "Fritz",
+    "last_name": "Cawson",
+    "email": "fcawson3@meetup.com",
+    "gender": "Male",
+    "job_title": "Graphic Designer"
+  },
+  {
+    "id": 5,
+    "first_name": "Bird",
+    "last_name": "Kohnemann",
+    "email": "bkohnemann4@dailymail.co.uk",
+    "gender": "Female",
+    "job_title": "VP Marketing"
+  },
+  {
+    "id": 6,
+    "first_name": "Whitney",
+    "last_name": "Normavell",
+    "email": "wnormavell5@symantec.com",
+    "gender": "Female",
+    "job_title": "Research Assistant II"
+  },
+  {
+    "id": 7,
+    "first_name": "Sherlocke",
+    "last_name": "Wishart",
+    "email": "swishart6@yolasite.com",
+    "gender": "Male",
+    "job_title": "Statistician IV"
+  },
+  {
+    "id": 8,
+    "first_name": "Lonee",
+    "last_name": "Basler",
+    "email": "lbasler7@unesco.org",
+    "gender": "Genderfluid",
+    "job_title": "Product Engineer"
+  },
+  {
+    "id": 9,
+    "first_name": "Shelden",
+    "last_name": "Patrie",
+    "email": "spatrie8@zdnet.com",
+    "gender": "Agender",
+    "job_title": "Compensation Analyst"
+  },
+  {
+    "id": 10,
+    "first_name": "Michael",
+    "last_name": "Feaks",
+    "email": "mfeaks9@stumbleupon.com",
+    "gender": "Male",
+    "job_title": "Recruiting Manager"
+  },
+  {
+    "id": 11,
+    "first_name": "Bathsheba",
+    "last_name": "Kelinge",
+    "email": "bkelingea@disqus.com",
+    "gender": "Female",
+    "job_title": "Data Coordinator"
+  },
+  {
+    "id": 12,
+    "first_name": "Christye",
+    "last_name": "Wedlock",
+    "email": "cwedlockb@wsj.com",
+    "gender": "Female",
+    "job_title": "Research Assistant III"
+  },
+  {
+    "id": 13,
+    "first_name": "Thorndike",
+    "last_name": "Mowle",
+    "email": "tmowlec@marketwatch.com",
+    "gender": "Agender",
+    "job_title": "Chief Design Engineer"
+  },
+  {
+    "id": 14,
+    "first_name": "Tanney",
+    "last_name": "Apple",
+    "email": "tappled@pagesperso-orange.fr",
+    "gender": "Male",
+    "job_title": "Senior Cost Accountant"
+  },
+  {
+    "id": 15,
+    "first_name": "Allianora",
+    "last_name": "Roux",
+    "email": "arouxe@w3.org",
+    "gender": "Female",
+    "job_title": "Pharmacist"
+  },
+  {
+    "id": 16,
+    "first_name": "Harley",
+    "last_name": "Shirtcliffe",
+    "email": "hshirtcliffef@cocolog-nifty.com",
+    "gender": "Female",
+    "job_title": "VP Product Management"
+  },
+  {
+    "id": 17,
+    "first_name": "Caryn",
+    "last_name": "Belding",
+    "email": "cbeldingg@intel.com",
+    "gender": "Genderfluid",
+    "job_title": "Computer Systems Analyst I"
+  },
+  {
+    "id": 18,
+    "first_name": "Tammie",
+    "last_name": "Treece",
+    "email": "ttreeceh@arizona.edu",
+    "gender": "Female",
+    "job_title": "Civil Engineer"
+  },
+  {
+    "id": 19,
+    "first_name": "Marabel",
+    "last_name": "Hayer",
+    "email": "mhayeri@nature.com",
+    "gender": "Bigender",
+    "job_title": "Engineer IV"
+  },
+  {
+    "id": 20,
+    "first_name": "Carlo",
+    "last_name": "Mebius",
+    "email": "cmebiusj@yandex.ru",
+    "gender": "Male",
+    "job_title": "Recruiting Manager"
+  }
+]
